@@ -19,8 +19,6 @@ Pull updates later with `/plugin marketplace update jdinkla-marketplace`.
   principles, and the conventions for writing commands.
 - [`commands/`](commands/) — one self-contained `.md` file per command; the
   filename is the command name, the frontmatter `description` says what it does.
-- [`specs/`](specs/) — background and design rationale (e.g. single- vs
-  multi-prompt design).
 
 ## License
 

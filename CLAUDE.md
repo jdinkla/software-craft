@@ -10,7 +10,6 @@ This repository **is a Claude Code plugin** named `software-craft`, published vi
 
 - **`.claude-plugin/plugin.json`** — The plugin manifest (`name`, `description`, `version`, `author`). The plugin name is `software-craft`.
 - **`commands/`** — Claude Code slash command definitions, one `.md` per command (e.g., `adr-create.md`, `tech-debt.md`, `qa-docs.md`). The command name comes from the filename, so `adr-create.md` is invoked as `/adr-create`. Frontmatter fields: `description`, `argument-hint`, and optionally `allowed-tools`, `model`.
-- **`specs/`** — Background research and design rationale (e.g., `PromptWriting.md` on single vs. multiple prompt design).
 
 ## Working on the plugin
 
@@ -32,7 +31,7 @@ Additional utility commands handle content processing (`/md-summarize`, `/md-con
 
 - Each command is a self-contained `commands/<name>.md` file with YAML frontmatter (`---` delimited block at top); the command name comes from the filename
 - Commands define a clear **role**, **instructions**, **output format**, and often **constraints**
-- Design principle: prefer separate single-purpose commands over one multi-mode command (see `specs/PromptWriting.md`)
+- Design principle: prefer separate single-purpose commands over one multi-mode command
 
 ## Key Principles
 
