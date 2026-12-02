@@ -22,7 +22,7 @@ This repository **is a Claude Code plugin** named `software-craft`, published vi
 
 The commands cluster into three engineering roles:
 
-1. **Software Architect** — ADR creation/refinement/review (`/adr-create`, `/adr-refine`, `/adr-review`)
+1. **Software Architect** — ADR creation/refinement/review (`/adr-create`, `/adr-refine`, `/adr-review`), arc42 architecture documentation (`/arc42-create`)
 2. **DDD Practitioner** — Domain analysis, bounded contexts, ubiquitous language (`/ddd-analyse`, `/qa-bssfn`)
 3. **Quality & Maintenance Engineer** — Tech debt, test coverage, test naming, docs (`/tech-debt`, `/test-coverage`, `/test-naming`, `/qa-docs`)
 
