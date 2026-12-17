@@ -22,4 +22,4 @@ Pull updates later with `/plugin marketplace update jdinkla-marketplace`.
 
 ## License
 
-MIT.
+[MIT](LICENSE).
