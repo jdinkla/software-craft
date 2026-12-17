@@ -23,7 +23,7 @@ The commands cluster into three engineering roles:
 
 1. **Software Architect** — ADR creation/refinement/review (`/adr-create`, `/adr-refine`, `/adr-review`), arc42 architecture documentation (`/arc42-create`)
 2. **DDD Practitioner** — Domain analysis, bounded contexts, ubiquitous language (`/ddd-analyse`, `/qa-bssn`)
-3. **Quality & Maintenance Engineer** — Test coverage, docs (`/test-coverage`, `/qa-docs`)
+3. **Quality & Maintenance Engineer** — Tech debt, test coverage, docs (`/tech-debt`, `/test-coverage`, `/qa-docs`)
 
 Additional utility commands handle content processing (`/md-condense`, `/md-translate`) and repo setup (`/just-init`, `/backlog-init`).
 
