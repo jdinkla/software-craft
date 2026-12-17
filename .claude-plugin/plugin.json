@@ -1,7 +1,7 @@
 {
   "name": "software-craft",
-  "description": "Prompts for software architecture, DDD, ADRs, QA, and content processing — ADR create/refine/review, arc42 documentation, DDD analysis, tech-debt and test audits, session handover, repo setup, plus markdown summarize/condense/translate.",
-  "version": "0.5.0",
+  "description": "Prompts for software architecture, DDD, ADRs, QA, and content processing — ADR create/refine/review, arc42 documentation, DDD analysis, BSSN, docs and test-coverage audits, session handover, repo setup, plus markdown condense/translate.",
+  "version": "0.6.0",
   "author": {
     "name": "Joern Dinkla",
     "email": "joern.dinkla@gmail.com"

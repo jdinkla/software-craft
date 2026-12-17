@@ -9,7 +9,7 @@ This repository **is a Claude Code plugin** named `software-craft`, published vi
 ## Repository Structure
 
 - **`.claude-plugin/plugin.json`** — The plugin manifest (`name`, `description`, `version`, `author`). The plugin name is `software-craft`.
-- **`commands/`** — Claude Code slash command definitions, one `.md` per command (e.g., `adr-create.md`, `tech-debt.md`, `qa-docs.md`). The command name comes from the filename, so `adr-create.md` is invoked as `/adr-create`. Frontmatter fields: `description`, `argument-hint`, and optionally `allowed-tools`, `model`.
+- **`commands/`** — Claude Code slash command definitions, one `.md` per command (e.g., `adr-create.md`, `test-coverage.md`, `qa-docs.md`). The command name comes from the filename, so `adr-create.md` is invoked as `/adr-create`. Frontmatter fields: `description`, `argument-hint`, and optionally `allowed-tools`, `model`.
 
 ## Working on the plugin
 
@@ -22,10 +22,10 @@ This repository **is a Claude Code plugin** named `software-craft`, published vi
 The commands cluster into three engineering roles:
 
 1. **Software Architect** — ADR creation/refinement/review (`/adr-create`, `/adr-refine`, `/adr-review`), arc42 architecture documentation (`/arc42-create`)
-2. **DDD Practitioner** — Domain analysis, bounded contexts, ubiquitous language (`/ddd-analyse`, `/qa-bssfn`)
-3. **Quality & Maintenance Engineer** — Tech debt, test coverage, test naming, docs (`/tech-debt`, `/test-coverage`, `/test-naming`, `/qa-docs`)
+2. **DDD Practitioner** — Domain analysis, bounded contexts, ubiquitous language (`/ddd-analyse`, `/qa-bssn`)
+3. **Quality & Maintenance Engineer** — Test coverage, docs (`/test-coverage`, `/qa-docs`)
 
-Additional utility commands handle content processing (`/md-summarize`, `/md-condense`, `/md-translate`) and repo setup (`/just-init`, `/backlog-init`).
+Additional utility commands handle content processing (`/md-condense`, `/md-translate`) and repo setup (`/just-init`, `/backlog-init`).
 
 ## Conventions for Commands
 

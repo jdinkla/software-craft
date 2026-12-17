@@ -65,7 +65,7 @@ Use Glob and Grep to find these. Be thorough but efficient.
 
 For each document or document group found:
 
-1. **Read** the file (or at least the first ~100 lines for long files) to understand its content
+1. **Read** the whole file. For reference docs, also check their claims against the code they describe
 2. **Classify** it into one or more of the 4  types, or flag it as "mixed" or "unclassifiable"
 3. **Assess quality** within its type:
    - Does a tutorial actually guide step-by-step?

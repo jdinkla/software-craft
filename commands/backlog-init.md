@@ -3,6 +3,7 @@ name: backlog-init
 description: Initialize the Backlog.md task tool in the current repo with the standard configuration (auto-commit on, no browser auto-open, editor code, bypass git hooks), update CLAUDE.md with the backlog workflow block, and commit the result.
 argument-hint: [web-ui-port]
 allowed-tools: Bash, Read, Edit
+disable-model-invocation: true
 ---
 
 # /backlog-init — set up Backlog.md in the current repo

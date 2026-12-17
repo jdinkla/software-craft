@@ -82,7 +82,8 @@ Follow these conventions (the house style, taken from the reference repo):
    `npm run test`, `cargo test`, `go test ./...`) detected in Step 1 — do NOT
    hardcode `uv`.
 7. Provide a small composite **`check:`** recipe chaining lint + format-check +
-   typecheck when those tools exist (`check: lint fmt typecheck`).
+   typecheck when those tools exist (`check: lint fmt-check typecheck`). `check`
+   must not modify files, so use the formatter's check mode, not `fmt`.
 8. Use `*ARGS` / parameters for recipes that should pass through flags
    (e.g. `test *ARGS:` forwarding to the runner), and named params with
    defaults where the reference does (`recipe ARG DEFAULT="x":`).
@@ -121,13 +122,18 @@ fmt:
     <format command>
 
 [group('dev')]
+[doc("Check formatting without changing files")]
+fmt-check:
+    <format command in check mode>
+
+[group('dev')]
 [doc("Type-check")]
 typecheck:
     <typecheck command>
 
 [group('dev')]
 [doc("Run all quality checks")]
-check: lint fmt typecheck
+check: lint fmt-check typecheck
 
 [group('dev')]
 [doc("Run tests")]
@@ -149,9 +155,9 @@ Apply these improvements, in order of priority:
    interpolation, or recipes that would fail to parse. A correct existing recipe
    is never "improved" into a different command without reason.
 2. **Add missing standard recipes** the repo can actually support but the
-   justfile lacks — e.g. `lint`, `fmt`, `typecheck`, `test`, `install`, a
+   justfile lacks — e.g. `lint`, `fmt`, `fmt-check`, `typecheck`, `test`, `install`, a
    `check:` composite, a `default:` listing recipe. Only add recipes whose
-   underlying tool exists (Step 1's rule #9 still applies).
+   underlying tool exists (Step 2's rule #9 still applies).
 3. **Mine new automation** — if CI workflows, a Makefile, npm scripts, or
    pre-commit hooks contain commands not yet represented as recipes, add them.
 4. **Bring up to house style** without churning working recipes:

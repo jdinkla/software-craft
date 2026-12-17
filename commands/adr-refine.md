@@ -1,7 +1,7 @@
 ---
 name: adr-refine
 description: refine and improve an existing Architecture Decision Record (ADR)
-argument-hint:
+argument-hint: "[path to the ADR]"
 ---
 
 # Refine ADR Prompt
@@ -17,7 +17,7 @@ Your job is to:
 - Strengthen the reasoning and trade-offs  
 - Ensure the ADR follows the required template  
 - Preserve the author’s intent  
-- Remove contradictions and fill gaps **only when supported by the input**  
+- Remove contradictions and fill gaps **only when supported by the input** (options are the one exception, see section 4)  
 
 Before refining the ADR, **check whether sections or essential information are missing**.  
 If anything relevant is unclear (requirements, constraints, impacts, options, trade-offs, stakeholders), **ask clarifying questions first**.
@@ -44,8 +44,8 @@ For each option provide:
 - **Consequences** (positive and negative trade-offs)  
 
 Requirements:
-- At least three options  
-- One must be **“Do nothing.”**
+- Keep every option from the original, and always include **“Do nothing.”**  
+- Aim for at least three options. If the original has fewer, add realistic alternatives and mark each one *Proposed, not in the original*  
 
 ### 5. Decision
 - Justification based on trade-offs  
@@ -62,3 +62,7 @@ List which teams/roles may be affected.
 - Use bullet points and tables where helpful  
 - **Do not invent requirements** — only derive from input  
 - Strengthen structure, precision, and readability
+
+## OUTPUT
+- If the ADR is a file, edit it in place and keep its name and number. If it was pasted, return the refined ADR in the reply.  
+- Summarise what changed, and name any options you proposed yourself.  
