@@ -7,7 +7,7 @@ Architecture Decision Records, quality & maintenance, and content processing.
 ## Install
 
 ```shell
-/plugin marketplace add jdinkla/claude-marketplace
+/plugin marketplace add jdinkla/agent-plugins
 /plugin install software-craft@jdinkla-marketplace
 ```
 

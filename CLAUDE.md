@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Repository Is
 
-This repository **is a Claude Code plugin** named `software-craft`, published via the marketplace at `jdinkla/claude-marketplace` (it appears there as a `github` source pointing at this repo). It bundles slash commands for software architecture, engineering analysis, and content processing. There is no build system, no tests, and no compiled code — just markdown files with YAML frontmatter.
+This repository **is a Claude Code plugin** named `software-craft`, published via the marketplace at `jdinkla/agent-plugins` (it appears there as a `github` source pointing at this repo). It bundles slash commands for software architecture, engineering analysis, and content processing. There is no build system, no tests, and no compiled code — just markdown files with YAML frontmatter.
 
 ## Repository Structure
 
